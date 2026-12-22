@@ -27,7 +27,7 @@ classifiers = [
 # laya is pinned: the engine is tested against this exact version (python/tests/vectors/).
 dependencies = [
   "jsonschema>=4.18",
-  "laya==0.5.4",
+  "laya==0.6.0",
   "torch>=2.2",
   "transformers>=4.48",
   "huggingface_hub>=0.30",
